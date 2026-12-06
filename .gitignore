@@ -62,3 +62,6 @@ temp/
 # Valgrind output
 valgrind*.log
 massif.*
+
+# Local GitHub wiki source. Published with wiki/scripts/update-wiki.sh.
+wiki/
